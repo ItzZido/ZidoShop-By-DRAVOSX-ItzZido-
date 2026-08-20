@@ -1,0 +1,6 @@
+{
+  "name": "Zitoshop",
+  "description": "Professional Web-based Photo Editor with Layers, Selection Tools, Painting, Typography, Transformations, and History",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

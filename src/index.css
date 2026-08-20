@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #121212;
+  --panel-bg: #1e1e1e;
+  --border-clr: #333333;
+  --accent-blue: #0078d4;
+  --accent-blue-hover: #006cb8;
+  --text-main: #e0e0e0;
+  --text-dim: #999999;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* Elegant Dark Radial Dots Canvas Backdrop */
+.canvas-backdrop {
+  background-color: #111111;
+  background-image: radial-gradient(#262626 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #181818;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4a4a4a;
+}
